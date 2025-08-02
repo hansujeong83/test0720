@@ -15,7 +15,8 @@
       "Bash(rm:*)",
       "Bash(ls:*)",
       "Bash(pkill:*)",
-      "Bash(taskkill:*)"
+      "Bash(taskkill:*)",
+      "Bash(npm start)"
     ],
     "deny": []
   }
